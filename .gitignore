@@ -1,0 +1,25 @@
+# Virtualenv
+.venv/
+env/
+venv/
+
+# Bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Dist/build
+build/
+dist/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# local configuration
+.env
